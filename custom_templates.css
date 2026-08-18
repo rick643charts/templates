@@ -1,5 +1,15 @@
 
 /* --------------Landscape Layout Templates----------------- */
+.master-layout-bf4d040d-9b4e-11f1-be7b-0af6f404cdcf .box1 {grid-column: 1/7; grid-row: 1/5;}
+.master-layout-bf4d040d-9b4e-11f1-be7b-0af6f404cdcf .box2 {grid-column: 7/10; grid-row: 1/5;}
+.master-layout-bf4d040d-9b4e-11f1-be7b-0af6f404cdcf .box3 {grid-column: 10/13; grid-row: 1/5;}
+.master-layout-bf4d040d-9b4e-11f1-be7b-0af6f404cdcf .box4 {grid-column: 1/4; grid-row: 5/9;}
+.master-layout-bf4d040d-9b4e-11f1-be7b-0af6f404cdcf .box5 {grid-column: 4/7; grid-row: 5/9;}
+.master-layout-bf4d040d-9b4e-11f1-be7b-0af6f404cdcf .box6 {grid-column: 7/10; grid-row: 5/9;}
+.master-layout-bf4d040d-9b4e-11f1-be7b-0af6f404cdcf .box7 {grid-column: 10/13; grid-row: 5/9;}
+.master-layout-bf4d040d-9b4e-11f1-be7b-0af6f404cdcf .box8 {grid-column: 1/4; grid-row: 9/13;}
+.master-layout-bf4d040d-9b4e-11f1-be7b-0af6f404cdcf .box9 {grid-column: 4/7; grid-row: 9/13;}
+.master-layout-bf4d040d-9b4e-11f1-be7b-0af6f404cdcf .box10 {grid-column: 7/13; grid-row: 9/13;}
 
 .master-layout-21c86383-8c3b-11f1-b1e1-02f31304b6f7 .box1 {grid-column: 1/4; grid-row: 1/5;}
 .master-layout-21c86383-8c3b-11f1-b1e1-02f31304b6f7 .box2 {grid-column: 4/13; grid-row: 1/3;}
