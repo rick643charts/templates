@@ -553,6 +553,11 @@
         "lookup_prefix": "command_plus",
         "po": true
     },
+    "Location+": {
+        "definition": "Grading pitch quality solely on location, independent of any factors of Stuff, compared to all other pitch types",
+        "lookup_prefix": "command_plus",
+        "po": true
+    },
     "xRV+": {
         "definition": "Expected Run Value+: Grading pitch quality in totality with factors of Stuff, Command, and Deception compared to all other pitch types",
         "lookup_prefix": "xrv_plus",
@@ -565,6 +570,11 @@
     },
     "pCommand+": {
         "definition": "Command+, but relative to pitches of the same type",
+        "lookup_prefix": "pcommand_plus",
+        "po": true
+    },
+    "pLocation+": {
+        "definition": "Location+, but relative to pitches of the same type",
         "lookup_prefix": "pcommand_plus",
         "po": true
     },
